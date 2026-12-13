@@ -1,0 +1,13 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Arch Linux Rebirth contributors"
+      }
+    ],
+    "Id": "Rebirth",
+    "License": "MIT",
+    "Name": "Rebirth",
+    "Description": "Original Rebirth gradient wallpaper"
+  }
+}

@@ -1,0 +1,46 @@
+# Desktop environment
+plasma-meta
+konsole
+dolphin
+ark
+spectacle
+sddm
+sddm-kcm
+qt6-wayland
+
+# Hardware, networking and sound
+linux
+linux-firmware
+networkmanager
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+bluez
+bluez-utils
+bluedevil
+mesa
+vulkan-radeon
+vulkan-intel
+
+# Desktop applications
+firefox
+kate
+okular
+gwenview
+kcalc
+kdeconnect
+partitionmanager
+
+# Rebirth visual identity and shell tools
+papirus-icon-theme
+noto-fonts
+noto-fonts-emoji
+ttf-dejavu
+zsh
+fastfetch
+git
+curl
+wget
+htop
+unzip
